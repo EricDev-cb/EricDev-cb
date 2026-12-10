@@ -7,9 +7,12 @@
 <p align="center">
   Desenvolvo e estudo ferramentas com Python, C, Bash e Lua, com foco em automação,
   segurança, desempenho e funcionamento interno dos sistemas.
-</p>
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,c,lua,git"
+       alt="Linux, C, Lua e Git" />
+</p>
+<h1 align="center">
 
 ### Sobre mim
 
