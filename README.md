@@ -1,72 +1,30 @@
-<p align="center">
-  <img src="./assets/ericdev.png" alt="Banner" width="100%">
-</p>
+<h1 align="center">Olá, eu sou Eric Rodrigues</h1>
+
+<h3 align="center">
+  Estudante de Cibersegurança | Linux, Android e Sistemas de Baixo Nível
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&weight=600&size=20&pause=1200&color=C9D1D9&center=true&vCenter=true&width=780&height=60&lines=%3E+Otimizar+%C3%A9+fazer+menos%2C+dar+mais%3B;%3E+Quebrar%2C+reconstruir+e+polir%3B;%3E+Depura%C3%A7%C3%A3o+vem+antes+da+resolu%C3%A7%C3%A3o%3B;%3E+Kernel+build+finalizada%3A+3+horas+e+5+segundos+%21" alt="Typing SVG" />
-</p>
-
-<h1 align="center">👋 Olá, eu sou o Eric!</h1>
-<h3 align="center">Estudante de Tecnologia de Baixo Nível & Entusiasta de Sistemas</h3>
-
-<p align="center">
-  💻 Developer Linux & Android (low-level) | Automação | Cybersecurity
-</p>
-
-<p align="center">
-  🐧 Linux • 📱 Android • 🐍 Python • 🔐 Cloud Security
-</p>
-
-<h3 align="center">🛠️ Minhas Ferramentas</h3>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,kotlin,androidstudio,vscode,py,docker,bash,git,linux" alt="Minhas Skills" />
-  </a>
+  Desenvolvo e estudo ferramentas com Python, C, Bash e Lua, com foco em automação,
+  segurança, desempenho e funcionamento interno dos sistemas.
 </p>
 
 ---
 
-### 🚀 Sobre Mim
+### Sobre mim
 
-Atualmente sou estudante de Cibersegurança, mas comecei a mexer com tecnologia aos 14 anos, principalmente com Bash e Linux. Sempre tive curiosidade de entender como as coisas funcionam por trás dos panos: *“Como isso funciona?”*, *“Como um software é instalado?”* ou *“Como ele é criado?”* eram perguntas recorrentes. 
+Sou estudante de Cibersegurança e entusiasta de Linux, Android e sistemas de baixo nível. 
+Comecei a explorar tecnologia por meio do Bash e do Linux e, desde então, mantenho o hábito 
+de investigar como os sistemas são construídos, executados e protegidos.
 
-Foi justamente essa curiosidade que despertou meu interesse pela área e me fez querer entender a fundo o funcionamento dos sistemas. O mais curioso é que estamos constantemente conectados à tecnologia, mas poucas pessoas entendem como ela realmente opera por baixo de tudo.
+Meus estudos e projetos concentram-se em:
 
-- 📅 **Nascimento:** 30/07/2009
-- 🎯 **Foco atual de estudos:**
-  - Sistemas Operacionais & Kernel Linux
-  - Redes, Segurança & Cloud Security
-  - Automação com Python
-  - Performance e otimização em ambientes Linux
+- desenvolvimento e automação com Python, C e Bash;
+- administração e personalização de ambientes Linux;
+- análise de segurança em sistemas Android;
+- compilação e personalização de kernels;
+- redes, segurança e fundamentos de cloud security;
+- desempenho, depuração e reprodução de ambientes.
 
----
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=midnightshady&theme=city_lights&hide_border=false&border_radius=5" height="150" alt="GitHub Streak" />
-</div>
-
-<h2 align="center">⌘ Commit Activity</h2>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph">
-  </picture>
-</div>
-
----
-
-<h3 align="center">🌐 Conecte-se Comigo</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/eric-r-842a963a7" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ericrodriguesdasilva134@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+Atualmente, estou trabalhando para transformar projetos experimentais em soluções mais 
+documentadas, testáveis e reproduzíveis.
